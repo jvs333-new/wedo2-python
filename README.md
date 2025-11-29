@@ -22,7 +22,7 @@ This project uses the `bleak` library to communicate with motors, sensors, light
 ## Installation
 
 ```bash
-pip install -r requirements.txt
+pip install wedo2-python
 ```
 
 ---
@@ -30,9 +30,9 @@ pip install -r requirements.txt
 ## Basic Usage
 
 ```python
-from wedo2 import WeDo2
+from wedo2 import WeDo2Hub
 
-hub = WeDo2('WeDo 2.0')
+hub = WeDo2Hub('WeDo 2.0')
 
 print('Hub name:', hub.name())
 print('Battery:', hub.get_battery_level())
@@ -42,7 +42,7 @@ hub.disconnect()
 
 ---
 
-# Class: WeDo2
+# Class: WeDo2Hub
 
 ## Connecting to the hub
 
